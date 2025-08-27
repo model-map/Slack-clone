@@ -10,7 +10,7 @@ const { PORT } = ENV;
 import { connectDB } from "./config/db.js";
 
 app.get("/", (req, res) => {
-  res.json({ message: "Server running!!!" });
+  res.json({ message: "Server running!" });
 });
 
 const startServer = async () => {
